@@ -16,7 +16,7 @@ Einiges tut er absichtlich nicht:
 - **Er schreibt in kleinen Schritten** und erklärt jeden. Im Referat müsst ihr jede Zahl erklären können.
 - Er hält sich an die Regeln in `course/material/r-conventions.md`: tidyverse, Pipe `|>`, ggplot2.
 
-Die Kurse starten mit einem der freien Modelle von OpenCode; ihr braucht dafür keinen Schlüssel. Freie Modelle gibt es nur eine Zeit lang, und manche nutzen Gespräche, um das Modell zu verbessern: Nichts Persönliches hineinkopieren. Später kann es einen Schlüssel für ein stärkeres Modell geben; Nicolas sagt es an. Er hat ein begrenztes Budget; verschwendet es nicht mit Plaudern.
+Das Kursmodell ist Qwen3 Coder Next, ein Modell auf den Servern der GWDG, eines Rechenzentrums für die Wissenschaft in Göttingen. Dafür braucht ihr einen eigenen Schlüssel, den ihr mit eurer Hochschulkennung kostenlos erzeugt, wie die Anleitung [OpenCode mit eigenem GWDG-Schlüssel](https://hands-on-computer-science.de/ds/de/items/opencode-gwdg-key/) zeigt. Die GWDG speichert weder eure Fragen noch die Antworten, aber euer Schlüssel hat Grenzen je Stunde und Tag; verschwendet sie nicht mit Plaudern. Die freien Modelle von OpenCode bleiben ein Rückfall: Es gibt sie nur eine Zeit lang, und manche nutzen Gespräche, um das Modell zu verbessern, also nichts Persönliches hineinkopieren.
 
 ## Wofür er gut ist
 

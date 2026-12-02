@@ -18,7 +18,7 @@ Alles andere ist für den Assistenten und OpenCode. Das könnt ihr ignorieren.
 2. Diesen Ordner herunterladen: grüner Knopf **Code**, dann **Download ZIP**, und die ZIP-Datei **entpacken** (Windows: Rechtsklick, *Alle extrahieren*).
 3. Den Ordner in OpenCode als Projekt öffnen, eine neue Sitzung starten und `/onboarding` tippen. Der Assistent fragt, in welchem Modul ihr seid, sieht nach, ob Positron, R und Quarto schon da sind, installiert mit euch, was fehlt, und führt euch von da an.
 
-Die Kurse starten mit einem der freien Modelle, die OpenCode mitbringt; ihr braucht dafür keinen Schlüssel.
+Das Kursmodell ist Qwen3 Coder Next bei der GWDG. Dafür erzeugt ihr euch mit eurer Hochschulkennung einen eigenen, kostenlosen Schlüssel und tragt ihn in OpenCode ein, wie die Anleitung [OpenCode mit eigenem GWDG-Schlüssel](https://hands-on-computer-science.de/ds/de/items/opencode-gwdg-key/) zeigt.
 
 Jeder Schritt mit jedem Klick: `course/material/software.md`.
 

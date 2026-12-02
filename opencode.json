@@ -3,12 +3,33 @@
   "instructions": [
     ".opencode/course-assistant.md"
   ],
-  "model": "opencode/space-bunny-free",
-  "small_model": "opencode/space-bunny-free",
+  "model": "saia/qwen3-coder-next",
+  "small_model": "saia/glm-5.3-flash",
   "enabled_providers": [
+    "saia",
     "openai",
     "opencode"
   ],
+  "provider": {
+    "saia": {
+      "name": "GWDG SAIA",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://chat-ai.academiccloud.de/v1"
+      },
+      "models": {
+        "qwen3-coder-next": {
+          "name": "Qwen3 Coder Next (Kursmodell)"
+        },
+        "qwen3.6-35b-a3b": {
+          "name": "Qwen 3.6 35B A3B"
+        },
+        "glm-5.3-flash": {
+          "name": "GLM 5.3 Flash"
+        }
+      }
+    }
+  },
   "share": "disabled",
   "permission": {
     "edit": {

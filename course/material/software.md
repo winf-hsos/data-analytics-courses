@@ -35,11 +35,11 @@ Unter Windows gibt es eine Falle: Ein Doppelklick auf die ZIP-Datei zeigt ihren 
 Startet OpenCode. Auf der Startseite seht ihr links eine Liste **Projects**.
 
 1. **Kursordner hinzufügen:** Klickt auf das kleine Ordnersymbol mit dem Plus neben *Projects* (Tooltip *Add project*), wählt euren Kursordner und klickt *Select Folder*.
-2. **Sitzung starten:** Klickt **New session**. Unter dem Eingabefeld steht das Modell, das der Kursordner voreingestellt hat, eines der freien Modelle von OpenCode. Ihr braucht keinen Schlüssel.
+2. **Sitzung starten:** Klickt **New session**. Unter dem Eingabefeld steht das Modell, das der Kursordner voreingestellt hat: Qwen3 Coder Next (Kursmodell) von der GWDG. Es braucht euren eigenen GWDG-Schlüssel.
 
-Freie Modelle kommen und gehen. Läuft das voreingestellte nicht, wählt in der Modellauswahl unter dem Eingabefeld ein anderes freies.
+Bis der Schlüssel eingetragen ist, wählt ihr in der Modellauswahl unter dem Eingabefeld eines der freien Modelle von OpenCode, zu erkennen an *free* im Namen.
 
-**Ein Schlüssel, wenn ihr einen bekommt:** In OpenCode unter der Projektliste auf **Settings**, dann links **Providers**. Beim Anbieter, für den der Schlüssel gilt, **+ Connect** klicken (steht er nicht in der Liste, zuerst *Show more providers*), **API key** wählen und einfügen. Ein Schlüssel kostet bei jeder Antwort Geld: Behandelt ihn wie ein Passwort, schickt ihn niemandem und kopiert ihn in keinen Chat, auch nicht in den mit eurem Assistenten.
+**Euer GWDG-Schlüssel:** Ihr erzeugt ihn selbst und kostenlos mit eurer Hochschulkennung und tragt ihn in OpenCode unter **Settings**, **Providers**, **GWDG SAIA** ein; die Anleitung [OpenCode mit eigenem GWDG-Schlüssel](https://hands-on-computer-science.de/ds/de/items/opencode-gwdg-key/) zeigt jeden Schritt. Behandelt ihn wie ein Passwort: Wer ihn hat, arbeitet unter eurem Namen und verbraucht eure Limits, also schickt ihn niemandem und kopiert ihn in keinen Chat, auch nicht in den mit eurem Assistenten.
 
 ## Teil 2: euer Assistent übernimmt
 

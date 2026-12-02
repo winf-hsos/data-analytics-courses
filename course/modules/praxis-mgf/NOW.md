@@ -35,7 +35,7 @@ Stand: 2026-11-11, Sitzung 2
 
 ## Feste Werte
 
-- Sprachmodell: vorerst die freien Modelle von OpenCode, voreingestellt im Kursordner. Einen Schlüssel für ein stärkeres Modell gibt Nicolas in Sitzung 2 aus.
+- Sprachmodell: seit dem 2. Dezember Qwen3 Coder Next bei der GWDG, voreingestellt im Kursordner, mit dem eigenen GWDG-Schlüssel jeder Person; der OpenAI-Kursschlüssel ist abgeschaltet. Die freien Modelle von OpenCode bleiben ein Rückfall.
 - Datensatz: `data/mds12_schoko_milch.csv`, 2.811 Befragte, 813 Variablen, UTF-8, Komma als Trennzeichen. Laden mit `read_csv("data/mds12_schoko_milch.csv")`, ohne weitere Angaben.
 
 ## Die Prüfung
